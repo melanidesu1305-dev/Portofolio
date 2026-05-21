@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Tampil</title>
+  <link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+<style>
+#preview{
+  cursor: pointer;
+}
+
+</style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html#contact">contact</a></li>
+      <li><a href="index.html#works">works</a></li>
+      <li>experience</li>
+      <li><a href="index.html"><strong>-Home-</strong></a></li>
+      <li><a href="profil.html">profil</a></li>
+      <li><a href="https://www.instagram.com/melan.mly?igsh=MTFkcmZ0cXl3YXB6eQ==" target="_blank">instagram</a></li>
+      <li>linkedin</li>
+    </ul>
+  </nav>
+  <header class="page-header">
+    <div class="container">
+      <h1>hasil<br>profil mahasiswa</h1>
+    </div>
+  </header>
+  <section class="page-content">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm">
+          <figure>
+            <img 
+              id="preview"
+              src="img/input_picture.webp" 
+              alt="input foto anda"
+            >
+            <input 
+              type="file" 
+              id="inputFoto" 
+              accept="image/*"
+              hidden
+            >
+            <figcaption>informatics student profile</figcaption>
+          </figure>
+
+        
+        </div>
+        <div class="col-sm">
+          <h2>data saya profile</h2>
+          <dl class="result-list" id="profileResult"></dl>
+          <a class="button" href="profil.html">Ubah Data</a>
+          <a class="button" href="index.html">Home</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer id="contact">
+    <h2>any questions?<br>find me here <br>melanidesu1305@gamail.com</h2>
+    <p>Made with logic and 🤍 - Melani 2026</p>
+  </footer>
+  <script src="javascript/js.js"></script>
+
+
+<script>
+
+const preview = document.getElementById("preview");
+const inputFoto = document.getElementById("inputFoto");
+
+preview.addEventListener("click", function () {
+
+  inputFoto.click();
+
+});
+
+inputFoto.addEventListener("change", function () {
+
+  const file = this.files[0];
+
+  if(file){
+
+    preview.src = URL.createObjectURL(file);
+
+  }
+
+});
+
+</script>
+
+</body>
+</html>

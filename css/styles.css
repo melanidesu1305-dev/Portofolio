@@ -1,0 +1,210 @@
+body {
+  margin: 0;
+  background-color: #47364e;
+  color: #f8fafc;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+nav {
+  position: relative;
+  padding: 15px 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 60px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 25px rgba(241, 235, 235, 0.5);
+  border: 0.5px solid #ccc;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+nav li,
+nav a {
+  color: #94a3b8;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  text-transform: capitalize;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #a51de4;
+}
+
+header {
+  padding: 140px 0 80px;
+  background-color: #9381ff;
+  border-bottom: 4px solid #7204a5;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  line-height: 1.1;
+  text-transform: capitalize;
+  background: linear-gradient(to right, #fff, #f9a8d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+h1 {
+  padding-top: 20px;
+  font-size: 80px;
+}
+
+h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+header ul {
+  margin: 30px 0;
+  padding: 0;
+  list-style: none;
+}
+
+header li {
+  font-family: "Space Grotesk", sans-serif;
+  color: #cbd5e1;
+  margin-bottom: 8px;
+}
+
+.button {
+  display: inline-block;
+  background: linear-gradient(135deg, #ec4899, #c084fc);
+  color: white;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: capitalize;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 20px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(192, 132, 252, 0.4);
+}
+
+.page-content,
+.project {
+  padding: 90px 0;
+}
+
+.project {
+  background: linear-gradient(135deg, #8b7cf6, #a78bfa, #c084fc);
+}
+
+figure {
+  margin: 0;
+}
+
+img {
+  width: 100%;
+  border-radius: 12px;
+  filter: grayscale(20%) contrast(110%);
+  transition: 0.5s;
+  border: 2px solid #334155;
+}
+
+img:hover {
+  filter: grayscale(0%);
+  background: linear-gradient(135deg, #8b7cf6, #a78bfa, #c084fc);
+}
+
+figcaption {
+  margin-top: 15px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 11px;
+  color: #64748b;
+  text-transform: capitalize;
+}
+
+.right-alignment {
+  text-align: right;
+}
+
+footer {
+  padding: 100px 0;
+  background-color: #020617;
+  text-align: center;
+  border-top: 1px solid #334155;
+}
+
+footer h2 {
+  font-size: 40px;
+  color: #7204a5;
+}
+
+footer p {
+  font-family: "Space Grotesk", sans-serif;
+  color: #475569;
+  margin-top: 40px;
+}
+
+form {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-family: "Space Grotesk", sans-serif;
+  /* color: #7204a5; */
+  color: #d271f8;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  color: #f8fafc;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #7204a5;
+}
+
+.result-list div {
+  display: grid;
+  grid-template-columns: 165px 1fr;
+  gap: 16px;
+  border-bottom: 1px solid #334155;
+  padding: 15px 0;
+}
+
+.result-list dt {
+  font-family: "Space Grotesk", sans-serif;
+  color: #7204a5;
+  font-weight: 700;
+}
